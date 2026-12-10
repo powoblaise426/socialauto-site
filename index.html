@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialAuto | Publication automatisée</title>
+    <meta name="description" content="SocialAuto simplifie la gestion et la publication de contenus sur les réseaux sociaux.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #252c42;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #55a6ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 6vw, 60px);
+            max-width: 850px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #55a6ff;
+        }
+
+        .hero p {
+            color: #b5bfd3;
+            max-width: 650px;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .badge {
+            background: #182746;
+            color: #75b7ff;
+            padding: 8px 18px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            background: #287df0;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .features {
+            padding: 60px 8%;
+            background: #11182b;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a2540;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #69adff;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #b5bfd3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            color: #9ca9c0;
+        }
+
+        footer a {
+            color: #69adff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SocialAuto.</div>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#fonctionnalites">Fonctionnalités</a>
+    </nav>
+</header>
+
+<section class="hero" id="accueil">
+
+    <div class="badge">Votre gestionnaire de réseaux sociaux</div>
+
+    <h1>
+        Gérez vos réseaux sociaux
+        <span>plus simplement.</span>
+    </h1>
+
+    <p>
+        SocialAuto est une plateforme conçue pour faciliter
+        la gestion, la programmation et la publication de
+        contenus sur plusieurs réseaux sociaux depuis une
+        interface unique.
+    </p>
+
+    <a href="#fonctionnalites" class="button">
+        Découvrir SocialAuto
+    </a>
+
+</section>
+
+<section class="features" id="fonctionnalites">
+
+    <h2>Les fonctionnalités de SocialAuto</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Publication centralisée</h3>
+            <p>
+                Gérez vos contenus depuis une interface
+                unique et simplifiez vos opérations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Programmation</h3>
+            <p>
+                Préparez vos publications et planifiez
+                leur diffusion.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Suivi des publications</h3>
+            <p>
+                Consultez les statuts et suivez
+                l'avancement de vos publications.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Gestion multimédia</h3>
+            <p>
+                Préparez vos contenus texte, image
+                et vidéo.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 SocialAuto. Tous droits réservés.</p>
+
+    <p>
+        Projet en cours de développement.
+    </p>
+</footer>
+
+</body>
+</html>
